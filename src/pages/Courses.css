@@ -1,0 +1,121 @@
+/* Courses Section */
+
+.courses-section {
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.section-label {
+    color: #0dcaf0;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.course-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.10);
+}
+
+.course-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e0f7fc;
+    color: #0891b2;
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.course-card h4 {
+    font-size: 21px;
+}
+
+.course-card p {
+    line-height: 1.6;
+}
+
+.course-card .btn {
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+    .courses-section {
+        padding: 40px 0;
+    }
+
+    .course-card {
+        padding: 12px !important;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+    .courses-section {
+        padding: 30px 0;
+    }
+
+    .courses-section .mb-5 {
+        margin-bottom: 28px !important;
+    }
+
+    .courses-section h1 {
+        font-size: 25px;
+    }
+
+    .courses-section .text-center > p:not(.section-label) {
+        font-size: 14px;
+    }
+
+    .course-card {
+        border-radius: 13px;
+        padding: 8px !important;
+    }
+
+    .course-card .card-body {
+        padding: 12px;
+    }
+
+    .course-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 20px;
+        margin-bottom: 12px !important;
+    }
+
+    .course-card h4 {
+        font-size: 18px;
+    }
+
+    .course-card p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .course-card .badge {
+        font-size: 11px;
+    }
+
+    .course-card .btn {
+        font-size: 13px;
+        padding: 9px;
+    }
+
+    .course-card .fw-semibold {
+        font-size: 14px;
+    }
+}

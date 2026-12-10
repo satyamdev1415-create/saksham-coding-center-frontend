@@ -1,0 +1,114 @@
+/* ==============================
+   SAKSHAM CODING CENTER NAVBAR
+============================== */
+
+.scc-navbar {
+    background: #212529 !important;
+    padding: 14px 0;
+    z-index: 1050;
+    border-bottom: 1px solid rgba(0, 212, 255, 0.15);
+}
+
+.scc-navbar .navbar-brand {
+    font-size: 25px;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+.scc-navbar .nav-link {
+    color: #cbd5e1;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.scc-navbar .nav-link:hover,
+.scc-navbar .nav-link.active {
+    color: #20c9e8;
+}
+
+.scc-toggler {
+    border: 1px solid rgba(32, 201, 232, 0.6);
+    padding: 8px 11px;
+    box-shadow: none !important;
+}
+
+.scc-toggler:focus {
+    box-shadow: none;
+}
+
+/* Desktop */
+
+@media (min-width: 992px) {
+    .scc-navbar-collapse {
+        display: flex !important;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 991.98px) {
+    .scc-navbar {
+        padding: 12px 0;
+    }
+
+    .scc-navbar .container {
+        position: relative;
+    }
+
+    .scc-navbar .navbar-brand {
+        font-size: 21px;
+    }
+
+    .scc-navbar-collapse {
+        position: absolute;
+        top: calc(100% + 12px);
+        left: 12px;
+        right: 12px;
+        width: auto;
+        background: #212529;
+        border: 1px solid rgba(32, 201, 232, 0.25);
+        border-radius: 14px;
+        padding: 15px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+        z-index: 1100;
+    }
+
+    .scc-navbar-collapse .navbar-nav {
+        align-items: stretch !important;
+        gap: 4px !important;
+    }
+
+    .scc-navbar-collapse .nav-link {
+        padding: 11px 12px;
+        border-radius: 8px;
+        font-size: 15px;
+    }
+
+    .scc-navbar-collapse .nav-link:hover,
+    .scc-navbar-collapse .nav-link.active {
+        background: rgba(32, 201, 232, 0.10);
+    }
+
+    .scc-navbar-collapse .btn {
+        width: 100%;
+        margin-top: 7px;
+        padding: 10px;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+    .scc-navbar .navbar-brand {
+        font-size: 19px;
+    }
+
+    .scc-toggler {
+        padding: 6px 9px;
+    }
+
+    .scc-navbar-collapse {
+        left: 8px;
+        right: 8px;
+    }
+}

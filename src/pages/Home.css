@@ -1,0 +1,229 @@
+/* ==========================
+   SAKSHAM HOME PAGE
+========================== */
+
+.hero-section {
+    background: linear-gradient(135deg, #0f172a, #172554);
+    padding: 90px 0;
+    overflow: hidden;
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+}
+
+.hero-section .lead {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 620px;
+}
+
+.hero-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 22px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.hero-icon {
+    font-size: 65px;
+    color: #0dcaf0;
+}
+
+.code-box {
+    background: #0b1120;
+    color: #ffffff;
+    padding: 22px;
+    border-radius: 12px;
+    text-align: left;
+    line-height: 2;
+    font-family: monospace;
+    margin-top: 25px;
+}
+
+.hero-section .btn {
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* Courses */
+
+#courses .course-card {
+    border-radius: 16px;
+    transition: 0.3s ease;
+}
+
+#courses .course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact */
+
+#contact {
+    background: #f8fafc;
+}
+
+/* ==========================
+   TABLET RESPONSIVE
+========================== */
+
+@media (max-width: 991px) {
+    .hero-section {
+        padding: 65px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-card {
+        padding: 28px;
+    }
+}
+
+/* ==========================
+   MOBILE RESPONSIVE
+========================== */
+
+@media (max-width: 576px) {
+
+    .hero-section {
+        padding: 45px 0 35px;
+    }
+
+    .hero-section .row {
+        --bs-gutter-y: 2rem;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+        line-height: 1.25;
+    }
+
+    .hero-section .lead {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-top: 18px !important;
+    }
+
+    .hero-section .badge {
+        font-size: 10px;
+        padding: 8px 10px !important;
+    }
+
+    .hero-section .btn {
+        font-size: 13px;
+        padding: 10px 14px;
+    }
+
+    .hero-section .d-flex {
+        gap: 10px !important;
+    }
+
+    .hero-section .text-info.mt-4 {
+        font-size: 13px;
+        margin-top: 22px !important;
+    }
+
+    .hero-card {
+        padding: 22px 16px;
+        border-radius: 16px;
+    }
+
+    .hero-icon {
+        font-size: 48px;
+    }
+
+    .hero-card h3 {
+        font-size: 20px;
+    }
+
+    .hero-card p {
+        font-size: 13px;
+    }
+
+    .code-box {
+        padding: 14px;
+        font-size: 12px;
+        line-height: 1.9;
+        margin-top: 18px;
+    }
+
+    #courses {
+        padding-top: 25px !important;
+        padding-bottom: 25px !important;
+    }
+
+    #courses .container {
+        padding-top: 15px !important;
+        padding-bottom: 15px !important;
+    }
+
+    #courses h2 {
+        font-size: 23px;
+    }
+
+    #courses .text-secondary {
+        font-size: 13px;
+    }
+
+    #courses .course-card .card-body {
+        padding: 16px !important;
+    }
+
+    #courses .course-card h4 {
+        font-size: 18px;
+    }
+
+    #courses .course-card p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    #courses .course-card .btn {
+        font-size: 13px;
+        padding: 9px;
+    }
+
+    #contact {
+        padding: 25px 0 !important;
+    }
+
+    #contact .container {
+        padding-top: 20px !important;
+        padding-bottom: 20px !important;
+    }
+
+    #contact h2 {
+        font-size: 22px;
+    }
+
+    #contact p {
+        font-size: 13px;
+    }
+
+    #contact .btn {
+        font-size: 13px;
+        padding: 10px 16px;
+    }
+
+    footer {
+        padding: 25px 0 !important;
+    }
+
+    footer h5 {
+        font-size: 16px;
+    }
+
+    footer p {
+        font-size: 13px;
+    }
+
+    footer small {
+        font-size: 11px;
+    }
+}
