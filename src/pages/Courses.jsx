@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import api from "../services/api";
+import "./Courses.css";
+
 
 function Courses() {
     const [courses, setCourses] = useState([]);
@@ -44,7 +46,7 @@ if (error) {
 }
 
 return (
-    <section className="container py-5">
+    <section className="container courses-section">
         <div className="text-center mb-5">
         <p className="section-label">OUR COURSES</p>
         <h1 className="fw-bold">Explore Our Courses</h1>

@@ -70,7 +70,12 @@ function Login() {
         window.dispatchEvent(new Event("authChanged"));
 
         // Navigate Home
+        // Redirect based on user role
+        if (userData.is_staff) {
+            navigate("/admin");
+        } else {
         navigate("/");
+        }
 
     } catch (err) {
         console.error("Login Error:", err.response?.data || err);
